@@ -1,0 +1,13 @@
+<?php
+
+$leftMenu = [
+    ['link'=>'Домой', 'href'=>'index.php'],
+    ['link'=>'О сайте', 'href'=>'index.php?id=about'],
+    ['link'=>'Контакты', 'href'=>'index.php?id=contact'],
+    ['link'=>'Таблица умножения', 'href'=>'index.php?id=table'],
+    ['link'=>'Калькулятор', 'href'=>'index.php?id=calc']
+];
+
+$welcome = "Добро пожаловать";
+
+?>

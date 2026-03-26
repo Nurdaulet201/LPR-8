@@ -1,0 +1,1 @@
+<span class="slogan">приходите к нам учиться</span>
